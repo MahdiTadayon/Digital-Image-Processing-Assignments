@@ -1,10 +1,12 @@
 # Digital Image Processing Assignments
 
-> A collection of image processing assignments implemented in Python — from basic operations to advanced techniques, developed during my MSc in Artificial Intelligence at Semnan University.
+A collection of image processing assignments implemented in Python — from basic operations to advanced techniques, developed during my MSc in Artificial Intelligence at Semnan University.
 
-![Python](https://img.shields.io/badge/Python-3.8+-blue.svg)
-![OpenCV](https://img.shields.io/badge/OpenCV-4.8+-green.svg)
-![NumPy](https://img.shields.io/badge/NumPy-1.24+-orange.svg)
+![Python](https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white)
+![OpenCV](https://img.shields.io/badge/OpenCV-5C3EE8?style=for-the-badge&logo=opencv&logoColor=white)
+![NumPy](https://img.shields.io/badge/NumPy-013243?style=for-the-badge&logo=numpy&logoColor=white)
+![Jupyter](https://img.shields.io/badge/Jupyter-F37626?style=for-the-badge&logo=jupyter&logoColor=white)
+![Matplotlib](https://img.shields.io/badge/Matplotlib-11557C?style=for-the-badge&logo=python&logoColor=white)
 
 ## 📌 About This Repository
 
